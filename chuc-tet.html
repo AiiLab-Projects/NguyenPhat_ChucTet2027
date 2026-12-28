@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chúc Tết gia đình - Xuân Đinh Mùi 2027</title>
+<meta name="description" content="Hái lộc đầu xuân, chọn lời chúc và làm thiệp Tết tặng cả nhà.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Pattaya&display=swap" rel="stylesheet">
+<style>
+:root {
+  --son: #bf1a1f;
+  --son-dam: #8f0f16;
+  --go: #3d0a0d;
+  --mai: #ffc93c;
+  --dao: #ffd5d3;
+  --la: #123f2d;
+  --la-sang: #2b6348;
+  --trang: #fff8f3;
+  --le: clamp(1.25rem, 5vw, 5rem);
+  --chu-lon: "Pattaya", "Segoe Script", cursive;
+}
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { font: 400 1.0625rem/1.65 "Be Vietnam Pro", "Segoe UI", sans-serif; color: var(--go); background: var(--son); }
+h1, h2 { font-family: var(--chu-lon); font-weight: 400; text-wrap: balance; }
+h2 { font-size: clamp(2.3rem, 5vw, 3.75rem); line-height: 1.3; }
+button, input, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; }
+section { padding: clamp(4rem, 9vw, 7.5rem) var(--le); }
+.khung { max-width: 1160px; margin-inline: auto; }
+
+.nut { min-height: 48px; padding: .65rem 1.4rem; border: 2px solid transparent; border-radius: 8px; font-weight: 700; background: var(--mai); color: var(--go); transition: background .2s; }
+.nut:hover { background: #ffdb7a; }
+.nut.vien { background: transparent; border-color: currentColor; color: inherit; }
+.nut.vien:hover { background: rgb(255 255 255 / .12); }
+
+/* Mở đầu */
+.mo-dau { position: relative; overflow: hidden; min-height: 100svh; padding: 0; color: var(--trang); background: var(--son); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; }
+.loi { padding: 3rem 0 3rem var(--le); position: relative; z-index: 1; }
+.loi h1 { font-size: clamp(3.6rem, 8.4vw, 8rem); line-height: 1.16; color: var(--mai); }
+.loi h1 span { display: block; }
+.o-ten { width: fit-content; max-width: 100%; margin-top: 1.25rem; padding: .45rem 1.3rem .55rem; border-radius: 8px; background: var(--mai); color: var(--son-dam); font: 400 clamp(1.5rem, 2.7vw, 2.3rem)/1.4 var(--chu-lon); }
+.loi p { max-width: 31rem; margin-top: 1.25rem; font-size: 1.1875rem; }
+.dem { display: flex; gap: clamp(1rem, 2.5vw, 2rem); margin-top: 2rem; }
+.dem b { display: block; font: 400 clamp(2.1rem, 4vw, 3.25rem)/1.2 var(--chu-lon); font-variant-numeric: tabular-nums; }
+.dem-nhan { margin-top: 2.25rem !important; font-weight: 700; font-size: 1rem !important; }
+.dem-nhan + .dem { margin-top: .4rem; }
+#canh { width: 100%; max-height: 100svh; align-self: start; display: block; overflow: visible; }
+.bao { cursor: pointer; outline: none; }
+.bao .du-dua { transform-box: fill-box; transform-origin: 50% 0; animation: dua 5s ease-in-out infinite alternate; }
+.bao:hover .than, .bao:focus-visible .than { fill: #fff0bd; }
+.bao:focus-visible .than { stroke: #fff; stroke-width: 5; }
+.bao.da-mo .than { fill: #d9705f; }
+@keyframes dua { from { transform: rotate(-4deg); } to { transform: rotate(4deg); } }
+.canh-hoa { position: absolute; top: -30px; width: 13px; height: 11px; background: var(--dao); border-radius: 80% 10% 70% 30%; pointer-events: none; animation: roi linear infinite; }
+@keyframes roi { to { transform: translate(-22vw, 108vh) rotate(560deg); } }
+
+/* Lời chúc */
+.chuc { background: var(--la); color: var(--trang); }
+.chuc h2 { color: var(--mai); }
+.chon { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.75rem 0 2.5rem; }
+.chon button { min-height: 46px; padding: .5rem 1.15rem; border: 0; border-radius: 8px; background: var(--la-sang); color: var(--trang); font-weight: 500; }
+.chon button:hover { background: #38785a; }
+.chon button[aria-pressed="true"] { background: var(--dao); color: var(--go); }
+#loi-chuc { font-size: clamp(1.45rem, 3vw, 2.35rem); line-height: 1.5; font-weight: 500; max-width: 25em; min-height: 6em; text-wrap: pretty; }
+.hang-nut { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+
+/* Phong tục */
+.tuc { background: var(--trang); }
+.tuc h2 { color: var(--son-dam); }
+.tuc .dan { max-width: 38rem; margin-top: .5rem; }
+.anh { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem 1.75rem; margin-top: 2.75rem; }
+.anh figure { grid-column: span 5; }
+.anh .rong { grid-column: span 7; }
+.anh .hep { grid-column: span 4; }
+.anh .rat-rong { grid-column: span 8; }
+.anh img { display: block; width: 100%; height: clamp(250px, 34vw, 420px); object-fit: cover; border-radius: 6px; background: var(--dao); }
+.anh h3, .meo h3 { font: 400 1.75rem/1.35 var(--chu-lon); color: var(--son-dam); }
+.anh h3 { margin-top: .9rem; }
+.anh p { max-width: 36rem; margin-top: .2rem; }
+.meo { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 1.75rem; margin-top: 4rem; padding-top: 2.5rem; border-top: 2px solid var(--son-dam); }
+.meo ul { padding-left: 1.2rem; margin-top: .6rem; }
+.meo li { margin-bottom: .5rem; }
+.meo li::marker { color: var(--son); }
+.nguon { max-width: 46rem; margin: 1.5rem auto 0; font-size: .875rem; }
+.nguon summary { cursor: pointer; padding: .5rem; }
+.nguon ul { list-style: none; padding: 0; margin-top: .5rem; }
+.nguon a { color: inherit; }
+
+/* Lịch */
+.lich { background: var(--dao); }
+.lich .khung { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 2rem clamp(2rem, 6vw, 6rem); align-items: start; }
+.lich h2 { color: var(--son-dam); }
+.lich ol { list-style: none; padding: 0; }
+.lich li { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1.25rem; padding: 1.15rem 0; border-bottom: 1px solid #dc9c9b; }
+.lich li:first-child { padding-top: .4rem; }
+.lich li:last-child { border: 0; }
+.ngay { font: 400 1.6rem/1.3 var(--chu-lon); color: var(--son-dam); }
+.lich small { display: block; font: 500 .9rem/1.5 "Be Vietnam Pro", sans-serif; color: #75292b; }
+.lich li.toi b::after { content: "Sắp tới"; margin-left: .6rem; padding: .15rem .55rem; border-radius: 5px; font-size: .8rem; background: var(--son); color: #fff; white-space: nowrap; }
+
+/* Thiệp */
+.thiep { background: var(--mai); }
+.thiep .khung { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 2.5rem clamp(2rem, 7vw, 6rem); align-items: center; }
+.thiep h2 { color: var(--son-dam); }
+.thiep form { display: grid; gap: 1.1rem; margin-top: 1.5rem; }
+.thiep label { font-weight: 700; display: grid; gap: .35rem; }
+.thiep input, .thiep textarea { width: 100%; padding: .75rem .9rem; border: 2px solid var(--go); border-radius: 8px; background: var(--trang); font-weight: 400; resize: vertical; }
+.thiep .nut { background: var(--son-dam); color: #fff; justify-self: start; }
+.thiep .nut:hover { background: var(--go); }
+#tam-thiep { width: 100%; height: auto; display: block; border-radius: 6px; box-shadow: 0 18px 40px -16px rgb(80 20 0 / .55); }
+
+footer { padding: 3rem var(--le); text-align: center; color: var(--trang); }
+footer > p { font: 400 clamp(1.5rem, 3vw, 2.2rem)/1.5 var(--chu-lon); }
+
+dialog { margin: auto; width: min(26rem, calc(100vw - 2.5rem)); padding: 2.25rem 1.75rem 1.75rem; border: 0; border-radius: 12px; background: var(--mai); color: var(--go); text-align: center; }
+dialog::backdrop { background: rgb(50 5 8 / .75); }
+dialog[open] { animation: mo .35s cubic-bezier(.2, .8, .2, 1); }
+@keyframes mo { from { transform: translateY(24px) scale(.95); opacity: 0; } }
+dialog h2 { font-size: 2.3rem; color: var(--son-dam); }
+dialog p { margin: .75rem 0; }
+dialog .loc { padding: .9rem 1rem; border-radius: 8px; background: var(--son-dam); color: #fff; font-weight: 700; }
+dialog .nut { background: transparent; border-color: var(--go); margin-top: .5rem; }
+
+@media (max-width: 800px) {
+  .mo-dau { grid-template-columns: 1fr; align-content: start; }
+  .loi { padding: 2.5rem var(--le) 0; }
+  .loi h1 { font-size: clamp(3.4rem, 17vw, 6rem); }
+  .loi p { font-size: 1.0625rem; }
+  .dem-nhan { margin-top: 1.5rem !important; }
+  .lich .khung, .thiep .khung, .meo { grid-template-columns: 1fr; }
+  .anh { grid-template-columns: minmax(0, 1fr); gap: 2.25rem; }
+  .anh figure, .anh figure[class] { grid-column: auto; }
+  .anh img { height: 68vw; }
+  .lich li { grid-template-columns: 6.8rem 1fr; gap: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .canh-hoa { display: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <section class="mo-dau">
+    <div class="loi">
+      <h1><span>Chúc mừng</span><span>năm mới</span></h1>
+      <div class="o-ten" id="o-ten"></div>
+      <p><strong class="ten-nha"></strong> chúc cả nhà một năm Đinh Mùi bình an, ấm áp và đủ đầy tiếng cười. Chạm vào bao lì xì trên cành đào để hái lộc nhé!</p>
+      <p class="dem-nhan" id="dem-nhan">Còn bao lâu nữa đến giao thừa?</p>
+      <div class="dem" id="dem">
+        <div><b data-dv="ngay">0</b>ngày</div>
+        <div><b data-dv="gio">0</b>giờ</div>
+        <div><b data-dv="phut">0</b>phút</div>
+        <div><b data-dv="giay">0</b>giây</div>
+      </div>
+    </div>
+    <svg id="canh" viewBox="0 0 640 580" role="group" aria-label="Cành đào treo sáu bao lì xì"></svg>
+  </section>
+
+  <section class="chuc">
+    <div class="khung">
+      <h2>Hôm nay bạn chúc Tết ai?</h2>
+      <div class="chon" id="chon"></div>
+      <p id="loi-chuc" aria-live="polite"></p>
+      <div class="hang-nut">
+        <button class="nut" id="doi">Đổi lời chúc khác</button>
+        <button class="nut vien" id="chep">Sao chép</button>
+        <button class="nut vien" id="dua-vao-thiep">Viết vào thiệp</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="tuc">
+    <div class="khung">
+      <h2>Tết có gì mà ai cũng mong?</h2>
+      <p class="dan">Tết Nguyên Đán mở đầu năm mới âm lịch. Đây là dịp người đi xa trở về, cả nhà tưởng nhớ tổ tiên và chúc nhau những điều lành.</p>
+      <div class="anh">
+        <figure class="rong">
+          <img src="anh-tet/noi-banh.jpg" alt="Nồi bánh chưng lớn trên bếp củi đỏ lửa, tàn lửa bay trong đêm" loading="lazy">
+          <figcaption><h3>Đêm canh nồi bánh</h3><p>Bánh được luộc suốt nhiều giờ, thường là qua đêm. Cả nhà thay nhau thêm nước, giữ lửa và kể chuyện bên bếp.</p></figcaption>
+        </figure>
+        <figure>
+          <img src="anh-tet/banh-chung.jpg" alt="Chiếc bánh chưng gói lá dong, buộc lạt" loading="lazy">
+          <figcaption><h3>Bánh chưng, bánh tét</h3><p>Gạo nếp, đậu xanh, thịt lợn gói trong lá. Miền Bắc có bánh chưng vuông gắn với sự tích Lang Liêu, miền Nam có bánh tét hình trụ.</p></figcaption>
+        </figure>
+        <figure class="hep">
+          <img src="anh-tet/hoa-dao.jpg" alt="Cành đào cắm bình gốm, treo dây trang trí đỏ" loading="lazy" style="object-position:50% 85%">
+          <figcaption><h3>Hoa đào miền Bắc</h3><p>Sắc hồng nở trong tiết lạnh, được tin là xua điều xấu và đón may mắn.</p></figcaption>
+        </figure>
+        <figure class="rat-rong">
+          <img src="anh-tet/hoa-mai.jpg" alt="Bông mai vàng nở trong nắng" loading="lazy">
+          <figcaption><h3>Hoa mai miền Nam</h3><p>Sắc vàng tượng trưng cho phú quý. Nhiều nhà tuốt lá mai từ giữa tháng Chạp để hoa nở đúng mùng Một.</p></figcaption>
+        </figure>
+        <figure>
+          <img src="anh-tet/ngu-qua.jpg" alt="Mâm trái cây ngày Tết có bưởi, dưa hấu, phật thủ" loading="lazy">
+          <figcaption><h3>Mâm ngũ quả</h3><p>Năm loại quả gửi gắm ước nguyện đủ đầy. Người miền Nam hay bày mãng cầu, dừa, đu đủ, xoài, đọc lái thành "cầu vừa đủ xài".</p></figcaption>
+        </figure>
+        <figure class="rong">
+          <img src="anh-tet/ban-tho.jpg" alt="Bàn thờ gia tiên ngày Tết với hai bình hoa đào" loading="lazy" style="object-position:50% 75%">
+          <figcaption><h3>Bàn thờ gia tiên</h3><p>Trước giao thừa, con cháu lau dọn bàn thờ, dâng hoa quả và thắp hương mời ông bà về ăn Tết cùng gia đình.</p></figcaption>
+        </figure>
+        <figure class="rong">
+          <img src="anh-tet/ong-do.jpg" alt="Ông đồ viết thư pháp tại Văn Miếu, Hà Nội" loading="lazy">
+          <figcaption><h3>Xin chữ đầu năm</h3><p>Người ta xin ông đồ một chữ như Phúc, An hay Tâm để treo trong nhà, vừa cầu may vừa tỏ lòng quý trọng sự học.</p></figcaption>
+        </figure>
+        <figure>
+          <img src="anh-tet/li-xi.jpg" alt="Bao lì xì đỏ treo trên cành mai vàng" loading="lazy" style="object-position:50% 32%">
+          <figcaption><h3>Lì xì mừng tuổi</h3><p>Bao đỏ tượng trưng cho may mắn. Điều quý là lời chúc đi kèm, không phải số tiền bên trong.</p></figcaption>
+        </figure>
+      </div>
+      <div class="meo">
+        <div>
+          <h3>Việc nên làm đầu năm</h3>
+          <ul>
+            <li>Mời người vui vẻ, hợp tuổi đến xông đất.</li>
+            <li>Đi lễ chùa, hái lộc, cầu bình an.</li>
+            <li>Chúc ông bà, bố mẹ trước rồi mới đi chơi xa.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Điều ông bà thường kiêng</h3>
+          <ul>
+            <li>Quét nhà ngày mùng Một, vì sợ quét mất lộc.</li>
+            <li>Làm vỡ bát đĩa, cãi vã hay nói điều xui.</li>
+            <li>Vay mượn, đòi nợ trong mấy ngày Tết.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lich">
+    <div class="khung">
+      <div>
+        <h2>Lịch Tết nhà mình</h2>
+        <p>Năm nay tháng Chạp chỉ có 29 ngày, nên giao thừa rơi vào tối 29. Nhớ về sớm kẻo lỡ bữa tất niên!</p>
+      </div>
+      <ol id="lich"></ol>
+    </div>
+  </section>
+
+  <section class="thiep" id="lam-thiep">
+    <div class="khung">
+      <div>
+        <h2>Làm tấm thiệp gửi người thương</h2>
+        <form id="form-thiep">
+          <label>Gửi đến<input name="den" maxlength="32" value="Ông bà nội" autocomplete="off"></label>
+          <label>Lời chúc<textarea name="loi" rows="5" maxlength="260"></textarea></label>
+          <label>Người gửi<input name="tu" maxlength="32" autocomplete="off"></label>
+          <button class="nut">Tải thiệp về máy</button>
+        </form>
+      </div>
+      <canvas id="tam-thiep" width="1080" height="1350" role="img" aria-label="Xem trước tấm thiệp Tết"></canvas>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Đi đâu cũng nhớ, Tết là về nhà.</p>
+  <details class="nguon">
+    <summary>Nguồn ảnh (Wikimedia Commons)</summary>
+    <ul>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Cooking_Chung_Cake.jpg">Nồi bánh chưng</a>: Hanoifun, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Banh_Chung_in_Vietnam.jpg">Bánh chưng</a>: Syced, CC0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:SG_ng12_th1n2023_(hoa_đào_chưng_Tết_2023_ở_Tân_Phú)_(1).jpg">Hoa đào</a>: Phương Huy, CC0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Hoa_mai_vàng_-_Flickr_-_PhiLinhPhiLan.jpg">Hoa mai</a>: Phi Phi Hoang, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Mẫu_trang_trí_mâm_hoa_quả_ngày_Tết.jpg">Mâm quả</a>: Rachel41Ng, CC0</li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ancestors_Altar_or_Gods_Altar_in_Tet,_North_Vietnam.jpg">Bàn thờ</a>: cadzo, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:Ong_do_Van_Mieu.JPG">Ông đồ</a>: Rungbachduong, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+      <li><a href="https://commons.wikimedia.org/wiki/File:LiXi.jpg">Lì xì</a>: Phan Ba, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+    </ul>
+    Ảnh được thu nhỏ và cắt khung khi hiển thị.
+  </details>
+</footer>
+
+<dialog id="hop-loc" aria-labelledby="loc-ten">
+  <h2 id="loc-ten"></h2>
+  <p id="loc-chuc"></p>
+  <p class="loc" id="loc-qua"></p>
+  <form method="dialog"><button class="nut">Nhận lộc</button></form>
+</dialog>
+
+<script>
+/* ===== SỬA NỘI DUNG CỦA GIA ĐÌNH BẠN Ở ĐÂY ===== */
+const TEN_GIA_DINH = "Gia đình mình";
+const TEN_TRANG_DAU = "Trần Viết Nguyên Phát";
+
+const LOI_CHUC = {
+  "Ông bà": [
+    "Con cháu kính chúc ông bà năm mới sức khỏe dồi dào, ăn ngon ngủ yên, sống lâu trăm tuổi để mãi là bóng mát của cả nhà.",
+    "Năm mới, chúng con mong ông bà luôn vui khỏe, minh mẫn. Còn ông bà là còn nơi để cả nhà tìm về.",
+    "Kính chúc ông bà thêm tuổi thêm thọ, thêm thật nhiều chiều thong thả bên ấm trà và đàn cháu nhỏ."
+  ],
+  "Bố mẹ": [
+    "Con chúc bố mẹ năm mới mạnh khỏe, bớt lo toan, thêm những ngày thảnh thơi. Cảm ơn bố mẹ vì đã luôn để đèn chờ con về.",
+    "Năm mới, con mong bố mẹ dành nhiều thời gian hơn cho mình. Việc nhà cứ để chúng con lo!",
+    "Chúc bố mẹ một năm an vui, tóc chậm bạc thêm và nụ cười thì ngày nào cũng có."
+  ],
+  "Anh chị em": [
+    "Chúc anh chị em mình năm mới công việc hanh thông, tiền vào như nước, và bận mấy cũng nhớ về ăn cơm nhà.",
+    "Năm mới chúc cả hội khỏe mạnh, vững vàng, có chuyện vui thì kể, có chuyện buồn thì gọi nhau ngay.",
+    "Chúc anh chị em một năm làm đâu trúng đó, đi đâu cũng gặp người thương, về nhà vẫn cãi nhau vui như hồi bé."
+  ],
+  "Các cháu nhỏ": [
+    "Chúc con năm mới hay ăn chóng lớn, học điều hay, chơi thật vui và luôn biết mình được cả nhà yêu thương.",
+    "Năm mới chúc con chăm ngoan, mạnh dạn, mỗi ngày khám phá thêm một điều thú vị.",
+    "Chúc con thêm một tuổi là thêm một chút cao, thêm một chút giỏi và thêm thật nhiều bạn tốt."
+  ],
+  "Cô dì chú bác": [
+    "Cháu kính chúc cô chú, các bác năm mới an khang, gia đạo ấm êm, làm ăn thuận lợi, vạn sự như ý.",
+    "Năm mới, cháu chúc cả nhà mình sức khỏe đầy, niềm vui đủ, bữa cơm nào cũng đông người.",
+    "Kính chúc các cô các bác một năm mưa thuận gió hòa, việc lớn việc nhỏ đều vừa ý."
+  ]
+};
+
+const LOC = [
+  ["Lộc Bình An", "Cả năm đi đến nơi, về đến chốn, lòng nhẹ như mây.", "Được miễn rửa bát ngày mùng Một."],
+  ["Lộc Đoàn Viên", "Bữa cơm nào cũng đông đủ, câu chuyện nào cũng rôm rả.", "Được chọn món cho bữa cơm nhà tiếp theo."],
+  ["Lộc Tài", "Làm chăm được đền đáp, tiền vào từ tốn mà đều đặn.", "Được xin thêm một bao lì xì của người lớn nhất nhà."],
+  ["Lộc Thọ", "Sức khỏe bền bỉ, ngủ ngon giấc, sáng dậy thấy đời tươi.", "Được một người trong nhà đấm lưng mười phút."],
+  ["Lộc Duyên", "Gặp người tử tế, giữ được người thương.", "Hôm nay không ai được hỏi bạn bao giờ cưới."],
+  ["Lộc Học", "Học đâu nhớ đó, càng học càng thấy vui.", "Được cả nhà vỗ tay khen một tràng thật to."]
+];
+
+const LICH = [
+  ["2027-01-30", "23 tháng Chạp", "Tiễn ông Công ông Táo", "Dọn bếp, cúng cá chép."],
+  ["2027-02-03", "27 tháng Chạp", "Gói bánh chưng", "Người rửa lá, người vo nếp, cả nhà canh nồi bánh."],
+  ["2027-02-05", "29 tháng Chạp", "Tất niên và giao thừa", "Ăn bữa cơm cuối năm rồi cùng đếm ngược."],
+  ["2027-02-06", "Mùng 1", "Tết nhà nội", "Chúc thọ ông bà, lì xì các cháu."],
+  ["2027-02-07", "Mùng 2", "Tết nhà ngoại", "Về thăm bên ngoại, ăn bữa cơm sum họp."],
+  ["2027-02-08", "Mùng 3", "Tết thầy cô", "Thăm thầy cô cũ và hàng xóm láng giềng."]
+];
+
+const GIAO_THUA = new Date("2027-02-06T00:00:00+07:00");
+/* ===== HẾT PHẦN NỘI DUNG ===== */
+
+const $ = s => document.querySelector(s);
+const giamChuyenDong = matchMedia("(prefers-reduced-motion: reduce)").matches;
+document.querySelectorAll(".ten-nha").forEach(e => e.textContent = TEN_GIA_DINH);
+
+$("#o-ten").textContent = TEN_TRANG_DAU;
+
+/* Cành đào: dùng chung cho phần mở đầu và tấm thiệp */
+const NHANH = [
+  ["M660 58 C540 70 470 150 360 150 S180 110 60 190", 15],
+  ["M505 109 C440 210 380 250 250 290 S130 330 90 380", 9],
+  ["M360 150 C320 100 280 60 200 40", 7],
+  ["M660 245 C590 270 560 330 470 350 S400 400 380 425", 10],
+  ["M250 290 C270 340 300 360 310 410", 5]
+];
+const NS = "http://www.w3.org/2000/svg";
+const svg = $("#canh");
+function tao(ten, thuocTinh, cha) {
+  const e = document.createElementNS(NS, ten);
+  for (const k in thuocTinh) e.setAttribute(k, thuocTinh[k]);
+  cha.append(e);
+  return e;
+}
+let hat = 27;
+const ngauNhien = () => (hat = hat * 16807 % 2147483647) / 2147483647;
+
+const HOA = [];
+NHANH.forEach(([d, w]) => {
+  const p = tao("path", { d, fill: "none", stroke: "#3d0a0d", "stroke-width": w, "stroke-linecap": "round" }, svg);
+  const dai = p.getTotalLength();
+  for (let s = 45; s <= dai; s += 24 + ngauNhien() * 26) {
+    const q = p.getPointAtLength(s);
+    HOA.push({ x: q.x + (ngauNhien() - .5) * 34, y: q.y + (ngauNhien() - .5) * 34, r: 8 + ngauNhien() * 11, g: ngauNhien() * 72, nu: ngauNhien() < .22 });
+  }
+});
+HOA.forEach(h => {
+  const g = tao("g", { transform: `translate(${h.x} ${h.y}) rotate(${h.g})` }, svg);
+  if (h.nu) { tao("circle", { r: h.r * .5, fill: "#ff9fa3" }, g); return; }
+  for (let i = 0; i < 5; i++)
+    tao("ellipse", { cy: -h.r * .62, rx: h.r * .48, ry: h.r * .6, fill: i % 2 ? "#ffd5d3" : "#ffe6e3", transform: `rotate(${i * 72})` }, g);
+  tao("circle", { r: h.r * .24, fill: "#d8434a" }, g);
+});
+
+const loc = [...LOC].sort(() => Math.random() - .5);
+[[82, 178, 48], [400, 146, 48], [95, 374, 42], [310, 410, 36], [470, 350, 52], [588, 280, 46]].forEach(([x, y, day], i) => {
+  const bao = tao("g", { class: "bao", transform: `translate(${x} ${y})`, tabindex: 0, role: "button", "aria-label": `Mở bao lì xì số ${i + 1}` }, svg);
+  const g = tao("g", { class: "du-dua", style: `animation-delay:${-i * 1.3}s` }, bao);
+  tao("rect", { x: -44, width: 88, height: day + 105, fill: "transparent" }, g);
+  tao("line", { y2: day, stroke: "#ffc93c", "stroke-width": 2 }, g);
+  tao("rect", { class: "than", x: -32, y: day, width: 64, height: 94, rx: 5, fill: "#ffc93c" }, g);
+  tao("path", { d: `M-32 ${day + 4} Q0 ${day + 50} 32 ${day + 4}`, fill: "none", stroke: "#bf1a1f", "stroke-width": 2.5 }, g);
+  tao("circle", { cy: day + 50, r: 14, fill: "#bf1a1f" }, g);
+  const chu = tao("text", { y: day + 56, "text-anchor": "middle", fill: "#ffc93c", "font-size": 17, "font-family": "Pattaya, cursive" }, g);
+  chu.textContent = "Lộc";
+  const mo = () => {
+    const [ten, chuc, qua] = loc[i % loc.length];
+    $("#loc-ten").textContent = ten;
+    $("#loc-chuc").textContent = chuc;
+    $("#loc-qua").textContent = qua;
+    bao.classList.add("da-mo");
+    $("#hop-loc").showModal();
+  };
+  bao.addEventListener("click", mo);
+  bao.addEventListener("keydown", e => {
+    if (e.key === "Enter" || e.key === " ") { e.preventDefault(); mo(); }
+  });
+});
+$("#hop-loc").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+if (!giamChuyenDong) for (let i = 0; i < 14; i++) {
+  const c = document.createElement("i");
+  c.className = "canh-hoa";
+  c.style.cssText = `left:${15 + Math.random() * 100}%;animation-duration:${9 + Math.random() * 9}s;animation-delay:${-Math.random() * 18}s`;
+  $(".mo-dau").append(c);
+}
+
+/* Đếm ngược */
+function demNguoc() {
+  const s = Math.floor((GIAO_THUA - Date.now()) / 1000);
+  if (s <= 0) {
+    $("#dem").hidden = true;
+    $("#dem").style.display = "none";
+    $("#dem-nhan").textContent = "Xuân Đinh Mùi đã về! Chúc cả nhà năm mới an khang.";
+    clearInterval(dongHo);
+    return;
+  }
+  const v = { ngay: Math.floor(s / 86400), gio: Math.floor(s / 3600) % 24, phut: Math.floor(s / 60) % 60, giay: s % 60 };
+  for (const k in v) $(`[data-dv=${k}]`).textContent = k === "ngay" ? v[k] : String(v[k]).padStart(2, "0");
+}
+const dongHo = setInterval(demNguoc, 1000);
+demNguoc();
+
+/* Lời chúc */
+let ai = Object.keys(LOI_CHUC)[0], so = 0;
+const hienChuc = () => $("#loi-chuc").textContent = LOI_CHUC[ai][so];
+Object.keys(LOI_CHUC).forEach(ten => {
+  const b = document.createElement("button");
+  b.textContent = ten;
+  b.setAttribute("aria-pressed", ten === ai);
+  b.onclick = () => {
+    ai = ten; so = 0; hienChuc();
+    document.querySelectorAll("#chon button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  };
+  $("#chon").append(b);
+});
+hienChuc();
+$("#doi").onclick = () => { so = (so + 1) % LOI_CHUC[ai].length; hienChuc(); };
+$("#chep").onclick = async e => {
+  const b = e.currentTarget;
+  try {
+    await navigator.clipboard.writeText(LOI_CHUC[ai][so]);
+    b.textContent = "Đã sao chép";
+  } catch {
+    getSelection().selectAllChildren($("#loi-chuc"));
+    b.textContent = "Đã chọn, nhấn Ctrl+C";
+  }
+  setTimeout(() => b.textContent = "Sao chép", 2200);
+};
+
+/* Lịch */
+const homNay = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Ho_Chi_Minh" }).format(new Date());
+const sapToi = LICH.findIndex(l => l[0] >= homNay);
+LICH.forEach(([ngay, am, viec, ghi], i) => {
+  const li = document.createElement("li");
+  if (i === sapToi) li.className = "toi";
+  const duong = new Intl.DateTimeFormat("vi-VN", { weekday: "long", day: "numeric", month: "numeric", timeZone: "UTC" }).format(new Date(ngay));
+  li.innerHTML = `<div class="ngay"></div><div><b></b><p></p></div>`;
+  li.querySelector(".ngay").textContent = am;
+  li.querySelector(".ngay").insertAdjacentHTML("beforeend", `<small>${duong}</small>`);
+  li.querySelector("b").textContent = viec;
+  li.querySelector("p").textContent = ghi;
+  $("#lich").append(li);
+});
+
+/* Thiệp */
+const f = $("#form-thiep"), cv = $("#tam-thiep"), c = cv.getContext("2d");
+f.tu.value = TEN_GIA_DINH;
+f.loi.value = LOI_CHUC["Ông bà"][0];
+
+function xuongDong(chu, rong) {
+  const dong = [];
+  for (const doan of chu.split("\n")) {
+    let d = "";
+    for (const tu of doan.split(/\s+/)) {
+      const thu = d ? d + " " + tu : tu;
+      if (d && c.measureText(thu).width > rong) { dong.push(d); d = tu; } else d = thu;
+    }
+    dong.push(d);
+  }
+  return dong;
+}
+function chuVua(chu, co, x, y, rong) {
+  do { c.font = `${co}px Pattaya, cursive`; co -= 2; } while (c.measureText(chu).width > rong && co > 20);
+  c.fillText(chu, x, y);
+}
+function veThiep() {
+  c.fillStyle = "#bf1a1f";
+  c.fillRect(0, 0, 1080, 1350);
+  c.save();
+  c.translate(440, -20);
+  c.lineCap = "round";
+  c.strokeStyle = "#3d0a0d";
+  NHANH.slice(0, 3).forEach(([d, w]) => { c.lineWidth = w; c.stroke(new Path2D(d)); });
+  HOA.filter(h => h.y < 230 || (h.x < 400 && h.y < 390 && h.x < 240)).forEach(h => {
+    c.save();
+    c.translate(h.x, h.y);
+    c.rotate(h.g * Math.PI / 180);
+    const cham = (r, mau) => { c.fillStyle = mau; c.beginPath(); c.arc(0, 0, r, 0, 7); c.fill(); };
+    if (h.nu) cham(h.r * .5, "#ff9fa3");
+    else {
+      for (let i = 0; i < 5; i++) {
+        c.fillStyle = i % 2 ? "#ffd5d3" : "#ffe6e3";
+        c.beginPath(); c.ellipse(0, -h.r * .62, h.r * .48, h.r * .6, 0, 0, 7); c.fill();
+        c.rotate(Math.PI * .4);
+      }
+      cham(h.r * .24, "#d8434a");
+    }
+    c.restore();
+  });
+  c.restore();
+
+  c.fillStyle = "#ffc93c";
+  c.font = "150px Pattaya, cursive";
+  c.fillText("Chúc mừng", 85, 520);
+  c.fillText("năm mới", 85, 690);
+  c.fillStyle = "#fff8f3";
+  if (f.den.value.trim()) chuVua("Gửi " + f.den.value.trim(), 58, 90, 805, 900);
+  let co = 42, dong;
+  do {
+    c.font = `500 ${co}px "Be Vietnam Pro", "Segoe UI", sans-serif`;
+    dong = xuongDong(f.loi.value.trim(), 900);
+    co -= 2;
+  } while (dong.length * (co + 2) * 1.5 > 330 && co > 14);
+  dong.forEach((d, i) => c.fillText(d, 90, 880 + i * (co + 2) * 1.5));
+  c.fillStyle = "#ffc93c";
+  if (f.tu.value.trim()) chuVua(f.tu.value.trim(), 58, 90, 1240, 640);
+  c.font = '500 30px "Be Vietnam Pro", "Segoe UI", sans-serif';
+  c.textAlign = "right";
+  c.fillText("Xuân Đinh Mùi 2027", 990, 1240);
+  c.textAlign = "left";
+}
+f.addEventListener("input", veThiep);
+f.addEventListener("submit", e => {
+  e.preventDefault();
+  cv.toBlob(b => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(b);
+    a.download = "thiep-tet-2027.png";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+});
+$("#dua-vao-thiep").onclick = () => {
+  f.den.value = ai;
+  f.loi.value = LOI_CHUC[ai][so];
+  veThiep();
+  $("#lam-thiep").scrollIntoView();
+};
+veThiep();
+const mau = "Chúc mừng năm mới ệẫửđĐ";
+Promise.allSettled([document.fonts.load("60px Pattaya", mau), document.fonts.load('500 40px "Be Vietnam Pro"', mau)]).then(veThiep);
+</script>
+</body>
+</html>
